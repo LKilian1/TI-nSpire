@@ -1,6 +1,6 @@
 # TI-Nspire CX – ARM-Lernprojekt
 
-Lernprojekt auf einem **TI-Nspire CX** (nicht CX II). Ziel ist, ARM, Hardware-Programmierung
+Lernprojekt auf einem **TI-Nspire CX CAS** (nicht CX II). Ziel ist, ARM, Hardware-Programmierung
 nach Datenblatt und Git zu lernen und dabei ein eigenes Projekt zu bauen.
 Das Projekt soll außerdem helfen, **eigene Ideen zu entwickeln**: aus Datenblättern,
 Registern und Schnittstellen selbst Projekte ableiten.
@@ -94,7 +94,7 @@ Jede Phase endet mit etwas Sichtbarem, einem Git-Meilenstein und einer Kreativit
 | 6. Außenwelt | UART (PL011): erst PC ↔ Pico über USB-UART-Adapter, dann Rechner ↔ Mikrocontroller (Anschluss an den Dock: Entscheidung offen) | Pull Requests, `rebase` |
 | 7. Eigenes Projekt | Komplett eigene Idee aus `IDEEN.md` | Was noch fehlt |
 
-**Aktueller Stand:** Phase 0, Projekt angelegt, CLAUDE.md erstellt.
+**Aktueller Stand:** Phase 0. GitHub-Repo steht (github.com/LKilian1/TI-nSpire). Offen: Ndless auf dem Rechner, SDK auf dem PC.
 
 ## Repo-Struktur (geplant)
 
