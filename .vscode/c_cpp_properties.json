@@ -1,0 +1,18 @@
+{
+    "configurations": [
+        {
+            "name": "TI-Nspire (Ndless)",
+            "compilerPath": "${env:HOME}/ndless/ndless-sdk/toolchain/install/bin/arm-none-eabi-gcc",
+            "compilerArgs": ["-mcpu=arm926ej-s", "-marm"],
+            "includePath": [
+                "${workspaceFolder}/**",
+                "${env:HOME}/ndless/ndless-sdk/include",
+                "${env:HOME}/ndless/ndless-sdk/include/freetype2"
+            ],
+            "defines": ["_TINSPIRE"],
+            "cStandard": "gnu11",
+            "intelliSenseMode": "linux-gcc-arm"
+        }
+    ],
+    "version": 4
+}
