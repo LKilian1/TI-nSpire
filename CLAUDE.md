@@ -29,7 +29,8 @@ Dieses Repo ist ein **Lernprojekt**. Das Lernen geht vor einer schnellen Lösung
    Was wurde gelernt? Was ist noch unklar? Zu Beginn der nächsten Sitzung den letzten Eintrag lesen
    und mit 1–2 Wiederholungsfragen starten.
 8. **Sprache:** Deutsch. Code, Bezeichner und Commit-Messages auf Englisch.
-9. **Tempo:** Kleine Schritte. Immer nur ein neues Konzept auf einmal. Nach jedem Schritt etwas, das
+9. **Tempo:** Kleine Schritte. **Nur eine Baustelle gleichzeitig.** Nicht parallel an Git, Rechner
+   und PC arbeiten. Höchstens 1–2 offene Fragen pro Antwort. Immer nur ein neues Konzept auf einmal. Nach jedem Schritt etwas, das
    man auf dem Rechner oder Emulator **sehen** kann.
 
 ## Lernende Person
@@ -46,7 +47,8 @@ Dieses Repo ist ein **Lernprojekt**. Das Lernen geht vor einer schnellen Lösung
 | CPU | ARM926EJ-S (Architektur ARMv5TEJ), 132 MHz, mit MMU und Caches |
 | RAM | 64 MB SDRAM |
 | Display | 320×240, 16 Bit Farbe (RGB565), Controller **ARM PrimeCell PL111** |
-| Betriebssystem | TI-OS **3.9.0.463**. Nicht updaten! Laut ndless.me von Ndless unterstützt |
+| Betriebssystem | TI-OS **3.9.1.38** (am 2026-12-01 von 3.9.0.463 aktualisiert, mit N-Link). Nicht weiter updaten! |
+| Bootloader | Boot1 3.0.0.99, Boot2 3.2.4.7 (ausgelesen mit N-Link) |
 | Native Programme | über **Ndless** (Jailbreak, nur für bestimmte OS-Versionen) |
 
 Memory-Map, also wichtige Peripherie-Adressen laut [Hackspire](https://hackspire.org).
@@ -67,7 +69,7 @@ Memory-Map, also wichtige Peripherie-Adressen laut [Hackspire](https://hackspire
 - **Ndless SDK** (enthält `arm-none-eabi-gcc`, `genzehn`, `make-prg`): https://github.com/ndless-nspire/Ndless
 - **Firebird** (Emulator, zum gefahrlosen Testen): https://github.com/nspire-emus/firebird
   Braucht einen ROM- bzw. Flash-Dump vom **eigenen** Rechner.
-- Übertragen auf den Rechner: TI-Nspire Student Software oder `tilp`/`libnspire`.
+- Übertragen auf den Rechner: **N-Link 0.1.6** (`n-link`, GUI; braucht `libssl1.1` aus Ubuntu 20.04). Aus einem normalen Terminal starten, nicht aus dem VS-Code-Snap-Terminal. TiLP 1.18 funktioniert mit OS 3.9 nicht zuverlässig (Timeout bei der Dateiliste).
 - Nützlich: `arm-none-eabi-objdump -d` (Disassembly), `arm-none-eabi-readelf`.
 
 ## Sicherheit / Dinge, die man nicht tun sollte
@@ -94,7 +96,7 @@ Jede Phase endet mit etwas Sichtbarem, einem Git-Meilenstein und einer Kreativit
 | 6. Außenwelt | UART (PL011): erst PC ↔ Pico über USB-UART-Adapter, dann Rechner ↔ Mikrocontroller (Anschluss an den Dock: Entscheidung offen) | Pull Requests, `rebase` |
 | 7. Eigenes Projekt | Komplett eigene Idee aus `IDEEN.md` | Was noch fehlt |
 
-**Aktueller Stand:** Phase 0. GitHub-Repo steht (github.com/LKilian1/TI-nSpire). Offen: Ndless auf dem Rechner, SDK auf dem PC.
+**Aktueller Stand:** Phase 0 fast fertig. GitHub-Repo steht (github.com/LKilian1/TI-nSpire). Ndless SDK gebaut (`~/ndless`, PATH in `~/.bashrc`). OS 3.9.1.38, Ndless installiert (nicht persistent: nach jedem Reset `ndless/ndless_installer_3.9.1` erneut öffnen). Offen: `.gitignore`, Lernlog, Commit der Änderungen. Danach Phase 1.
 
 ## Repo-Struktur (geplant)
 
