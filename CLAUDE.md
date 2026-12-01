@@ -37,7 +37,7 @@ Dieses Repo ist ein **Lernprojekt**. Das Lernen geht vor einer schnellen Lösung
 
 - Grundkenntnisse vorhanden: C, Linux-Terminal, Git, Mikrocontroller (Arduino/Pico/ESP32).
 - Neu: ARM-Architektur, ARM-Assembler, Register-Programmierung nach Datenblatt, Ndless.
-- Vorhandenes Werkzeug: USB-Kabel für den Rechner, Mikrocontroller-Board, USB-UART-Adapter.
+- Vorhandenes Werkzeug: USB-Kabel für den Rechner, **Raspberry Pi Pico** (und andere Mikrocontroller-Boards), USB-UART-Adapter.
   **Kein** Lötkolben/Multimeter (wichtig für Phase 6).
 
 ## Hardware: TI-Nspire CX
@@ -96,7 +96,7 @@ Jede Phase endet mit etwas Sichtbarem, einem Git-Meilenstein und einer Kreativit
 | 6. Außenwelt | UART (PL011): erst PC ↔ Pico über USB-UART-Adapter, dann Rechner ↔ Mikrocontroller (Anschluss an den Dock: Entscheidung offen) | Pull Requests, `rebase` |
 | 7. Eigenes Projekt | Komplett eigene Idee aus `IDEEN.md` | Was noch fehlt |
 
-**Aktueller Stand:** Phase 0 fast fertig. GitHub-Repo steht (github.com/LKilian1/TI-nSpire). Ndless SDK gebaut (`~/ndless`, PATH in `~/.bashrc`). OS 3.9.1.38, Ndless installiert (nicht persistent: nach jedem Reset `ndless/ndless_installer_3.9.1` erneut öffnen). Offen: `.gitignore`, Lernlog, Commit der Änderungen. Danach Phase 1.
+**Aktueller Stand:** Phase 0 und 1 erledigt. OS 3.9.1.38 + Ndless (nicht persistent: nach jedem Reset `ndless/ndless_installer_3.9.1` erneut öffnen). `src/hello` zeigt eine Msgbox. Programme liegen auf dem Rechner im Ordner `projekte/`. Nächstes: Phase 2 (ARM-Grundlagen). Sitzung mit Wiederholungsfragen aus `docs/lernlog.md` beginnen.
 
 ## Repo-Struktur (geplant)
 
