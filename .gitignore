@@ -1,0 +1,4 @@
+# Build-Artefakte (werden von make erzeugt)
+*.o
+*.elf
+*.tns
