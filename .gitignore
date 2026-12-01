@@ -2,3 +2,10 @@
 *.o
 *.elf
 *.tns
+
+# TI-Betriebssysteme (urheberrechtlich geschützt, nie ins Repo)
+*.tco
+*.tcc
+*.tco2
+*.tcc2
+*.tct2
